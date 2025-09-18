@@ -1,0 +1,49 @@
+body {
+    font-family: sans-serif;
+    background-color: #202020;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.game-container {
+    display: flex;
+    align-items: flex-start;
+    border: 3px solid #fff;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #303030;
+}
+
+canvas {
+    border: 1px solid #fff;
+    background-color: #000;
+}
+
+.info {
+    margin-left: 20px;
+    text-align: center;
+}
+
+.info h2 {
+    margin-top: 0;
+}
+
+#game-over {
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
